@@ -46,3 +46,7 @@ sites/simpletest
 
 # Ignore multi-site test environment.
 # simpletest
+
+# Ignore .idea directory.  .idea is used JetBrains IDEs (such as IntelliJ IDEA,
+# PyCharm, WebStorm, PHPStorm, and Android Studio) to store project-specific configurations
+.idea/
